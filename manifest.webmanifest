@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Math Ninja",
-  "short_name": "Math Ninja",
-  "description": "Play mental maths games, explore eight kingdoms and earn a black belt. Play offline after setup.",
+  "name": "Study Ninja",
+  "short_name": "Study Ninja",
+  "description": "Play maths, English and verbal reasoning games, explore eight kingdoms and earn a black belt. Play offline after setup.",
   "lang": "en-GB",
   "start_url": "./",
   "scope": "./",
